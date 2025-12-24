@@ -1,0 +1,34 @@
+HOW TO CHANGE THE APPLICATION LOGO/ICON
+=========================================
+
+To change the POS application logo, you need to add an icon file to this folder (public/).
+
+REQUIRED FILES:
+--------------
+1. icon.png - Main application icon (recommended size: 512x512 pixels or 256x256 pixels)
+
+FILE LOCATIONS:
+--------------
+Place your icon.png file in: public/icon.png
+
+RECOMMENDED ICON SPECIFICATIONS:
+-------------------------------
+- Format: PNG with transparent background
+- Size: 512x512 pixels (or 256x256 pixels minimum)
+- Name: icon.png
+
+STEPS TO CHANGE:
+---------------
+1. Create or download your POS system logo/icon as a PNG file
+2. Rename it to "icon.png"
+3. Copy it to this folder: POS-SYSTEM-off/public/
+4. Restart the application
+
+The icon will appear in:
+- Application window title bar
+- Windows taskbar
+- Alt+Tab switcher
+- Desktop shortcut (when you create exe installer)
+
+For best results, use a simple, clear icon that represents your business or POS system.
+You can create icons at: https://www.canva.com or https://favicon.io/
